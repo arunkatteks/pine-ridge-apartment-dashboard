@@ -52,7 +52,7 @@
       "__EMPTY_1": 1377
     }
   ],
-  "Acct stmt 29-03-26 to 10-11-26 ": [
+  "Acct stmt 29-03-26 to 23-11-26 ": [
     {
       "Date": 46083,
       "Narratoin": "ATW-403875XXXXXX8577-11821625-BANGALORE",
@@ -287,10 +287,11 @@
     },
     {
       "Date": 46112,
-      "Narratoin": "UPI SETTLEMENT -CNT784- 31/03/26",
-      "RefNO": "000000000000000",
-      "Value Date": 46112,
-      "Credit": 10000,
+      "Narratoin": 16857.99,
+      "RefNO": 16857.99,
+      "Value Date": 16857.99,
+      "Debit": 16857.99,
+      "Credit": 16857.99,
       "Closing balance": 16857.99
     },
     {
@@ -307,7 +308,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46114,
       "Credit": 16000,
-      "Closing balance": 40780.11
+      "Closing balance": 40780.11,
+      "__EMPTY_1": 46142,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Mallaiah Salary",
+      "__EMPTY_4": 10000
     },
     {
       "Date": 46115,
@@ -315,7 +320,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46115,
       "Credit": 5961.06,
-      "Closing balance": 46741.17
+      "Closing balance": 46741.17,
+      "__EMPTY_1": 46116,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Plumbing work at ground floor",
+      "__EMPTY_4": 4000
     },
     {
       "Date": 46115,
@@ -323,7 +332,11 @@
       "RefNO": "0000000482541472",
       "Value Date": 46115,
       "Credit": 2000,
-      "Closing balance": 48741.17
+      "Closing balance": 48741.17,
+      "__EMPTY_1": 46122,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "Electricity Bill",
+      "__EMPTY_4": 18441
     },
     {
       "Date": 46116,
@@ -331,7 +344,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46116,
       "Credit": 12000,
-      "Closing balance": 60741.17
+      "Closing balance": 60741.17,
+      "__EMPTY_1": 46142,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "Common area Wifi",
+      "__EMPTY_4": 589
     },
     {
       "Date": 46117,
@@ -339,7 +356,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46117,
       "Credit": 6000,
-      "Closing balance": 66741.17
+      "Closing balance": 66741.17,
+      "__EMPTY_1": 46142,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Security Salary",
+      "__EMPTY_4": 13000
     },
     {
       "Date": 46118,
@@ -347,7 +368,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46118,
       "Credit": 15000,
-      "Closing balance": 81741.17
+      "Closing balance": 81741.17,
+      "__EMPTY_1": 46145,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BBMP - Garbage Pickup",
+      "__EMPTY_4": 3500
     },
     {
       "Date": 46119,
@@ -355,7 +380,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46119,
       "Credit": 8000,
-      "Closing balance": 89741.17
+      "Closing balance": 89741.17,
+      "__EMPTY_1": 46122,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BWSSB Bill",
+      "__EMPTY_4": 32593
     },
     {
       "Date": 46120,
@@ -363,7 +392,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46120,
       "Credit": 5000,
-      "Closing balance": 94741.17
+      "Closing balance": 94741.17,
+      "__EMPTY_1": 46141,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "Rangoli",
+      "__EMPTY_4": 300
     },
     {
       "Date": 46121,
@@ -371,7 +404,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46121,
       "Credit": 4000,
-      "Closing balance": 98741.17
+      "Closing balance": 98741.17,
+      "__EMPTY_1": 45778,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Housekeeping Salary",
+      "__EMPTY_4": 11000
     },
     {
       "Date": 46122,
@@ -379,7 +416,11 @@
       "RefNO": "0000000409235111",
       "Value Date": 46122,
       "Debit": 8995,
-      "Closing balance": 89746.17
+      "Closing balance": 89746.17,
+      "__EMPTY_1": 46141,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "Mallayya+Security -Drinking Water",
+      "__EMPTY_4": 500
     },
     {
       "Date": 46122,
@@ -499,7 +540,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46144,
       "Credit": 16000,
-      "Closing balance": 44307.17
+      "Closing balance": 44307.17,
+      "__EMPTY_1": 46151,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "Electricity Bill",
+      "__EMPTY_4": 17982
     },
     {
       "Date": 46145,
@@ -507,7 +552,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46145,
       "Credit": 22000,
-      "Closing balance": 66307.17
+      "Closing balance": 66307.17,
+      "__EMPTY_1": 46151,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "Common area Wifi",
+      "__EMPTY_4": 589
     },
     {
       "Date": 46146,
@@ -515,7 +564,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46146,
       "Credit": 7961.06,
-      "Closing balance": 74268.23
+      "Closing balance": 74268.23,
+      "__EMPTY_1": 46151,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Generator diesel",
+      "__EMPTY_4": 3877.62
     },
     {
       "Date": 46147,
@@ -523,7 +576,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46147,
       "Credit": 8000,
-      "Closing balance": 82268.23
+      "Closing balance": 82268.23,
+      "__EMPTY_1": 46151,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "Phenyl",
+      "__EMPTY_4": 360
     },
     {
       "Date": 46148,
@@ -531,7 +588,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46148,
       "Credit": 8000,
-      "Closing balance": 90268.23
+      "Closing balance": 90268.23,
+      "__EMPTY_1": 46151,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Duct area cleaning",
+      "__EMPTY_4": 800
     },
     {
       "Date": 46148,
@@ -539,7 +600,11 @@
       "RefNO": "0000000417490749",
       "Value Date": 46148,
       "Credit": 2000,
-      "Closing balance": 92268.23
+      "Closing balance": 92268.23,
+      "__EMPTY_1": 46155,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BWSSB Bill",
+      "__EMPTY_4": 35750
     },
     {
       "Date": 46149,
@@ -547,7 +612,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46149,
       "Credit": 2000,
-      "Closing balance": 94268.23
+      "Closing balance": 94268.23,
+      "__EMPTY_1": 46161,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Tap repair at common area",
+      "__EMPTY_4": 850
     },
     {
       "Date": 46150,
@@ -555,7 +624,11 @@
       "RefNO": "000000000000000",
       "Value Date": 46150,
       "Credit": 4000,
-      "Closing balance": 98268.23
+      "Closing balance": 98268.23,
+      "__EMPTY_1": 46164,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Jump wire repair from BESCOM",
+      "__EMPTY_4": 500
     },
     {
       "Date": 46151,
@@ -563,7 +636,11 @@
       "RefNO": "0000001411586893",
       "Value Date": 46151,
       "Debit": 8755,
-      "Closing balance": 89513.23
+      "Closing balance": 89513.23,
+      "__EMPTY_1": 46173,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Mallaiah Salary",
+      "__EMPTY_4": 10000
     },
     {
       "Date": 46151,
@@ -571,7 +648,11 @@
       "RefNO": "0000001411586964",
       "Value Date": 46151,
       "Debit": 9227,
-      "Closing balance": 80286.23
+      "Closing balance": 80286.23,
+      "__EMPTY_1": 46173,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Security Salary",
+      "__EMPTY_4": 13000
     },
     {
       "Date": 46151,
@@ -579,7 +660,11 @@
       "RefNO": "HDFCH00987788762",
       "Value Date": "09/05/26",
       "Debit": 7715.62,
-      "Closing balance": 72570.61
+      "Closing balance": 72570.61,
+      "__EMPTY_1": 46173,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Housekeeping Salary",
+      "__EMPTY_4": 11000
     },
     {
       "Date": 46151,
@@ -587,7 +672,11 @@
       "RefNO": "KKBKH26129655799",
       "Value Date": "09/05/26",
       "Credit": 2000,
-      "Closing balance": 74570.61
+      "Closing balance": 74570.61,
+      "__EMPTY_1": 46173,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BBMP - Garbage Pickup",
+      "__EMPTY_4": 3500
     },
     {
       "Date": 46152,
@@ -707,7 +796,11 @@
       "RefNO": "HDFCH01029461891",
       "Value Date": "01/06/26",
       "Debit": 24650,
-      "Closing balance": 30331.67
+      "Closing balance": 30331.67,
+      "__EMPTY_1": 46181,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "Electricity Bill",
+      "__EMPTY_4": 17242
     },
     {
       "Date": "02/06/26",
@@ -715,7 +808,11 @@
       "RefNO": "000000000000000",
       "Value Date": "02/06/26",
       "Credit": 16000,
-      "Closing balance": 46331.67
+      "Closing balance": 46331.67,
+      "__EMPTY_1": 46203,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Mallaiah Salary",
+      "__EMPTY_4": 10000
     },
     {
       "Date": "03/06/26",
@@ -723,7 +820,11 @@
       "RefNO": "000000000000000",
       "Value Date": "03/06/26",
       "Credit": 7961.06,
-      "Closing balance": 54292.73
+      "Closing balance": 54292.73,
+      "__EMPTY_1": 46203,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Security Salary",
+      "__EMPTY_4": 13000
     },
     {
       "Date": "04/06/26",
@@ -731,7 +832,11 @@
       "RefNO": "000000000000000",
       "Value Date": "04/06/26",
       "Credit": 14000,
-      "Closing balance": 68292.73
+      "Closing balance": 68292.73,
+      "__EMPTY_1": 46203,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Housekeeping Salary",
+      "__EMPTY_4": 11000
     },
     {
       "Date": "06/06/26",
@@ -739,7 +844,11 @@
       "RefNO": "0000615707309768",
       "Value Date": "06/06/26",
       "Credit": 2000,
-      "Closing balance": 70292.73
+      "Closing balance": 70292.73,
+      "__EMPTY_1": 46203,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BBMP - Garbage Pickup",
+      "__EMPTY_4": 3500
     },
     {
       "Date": "06/06/26",
@@ -747,7 +856,11 @@
       "RefNO": "000000000000000",
       "Value Date": "06/06/26",
       "Credit": 4000,
-      "Closing balance": 74292.73
+      "Closing balance": 74292.73,
+      "__EMPTY_1": 46181,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "Common area Wifi",
+      "__EMPTY_4": 589
     },
     {
       "Date": "06/06/26",
@@ -755,7 +868,11 @@
       "RefNO": "0000001045605772",
       "Value Date": "06/06/26",
       "Credit": 2000,
-      "Closing balance": 76292.73
+      "Closing balance": 76292.73,
+      "__EMPTY_1": 46195,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Generator diesel",
+      "__EMPTY_4": 4206.82
     },
     {
       "Date": "06/06/26",
@@ -763,7 +880,11 @@
       "RefNO": "KKBKH26157708784",
       "Value Date": "06/06/26",
       "Credit": 2000,
-      "Closing balance": 78292.73
+      "Closing balance": 78292.73,
+      "__EMPTY_1": 46195,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Security door replacement",
+      "__EMPTY_4": 6000
     },
     {
       "Date": "06/06/26",
@@ -771,7 +892,11 @@
       "RefNO": "KKBKH26157709072",
       "Value Date": "06/06/26",
       "Credit": 2000,
-      "Closing balance": 80292.73
+      "Closing balance": 80292.73,
+      "__EMPTY_1": 46195,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BWSSB Bill",
+      "__EMPTY_4": 35750
     },
     {
       "Date": "07/06/26",
@@ -779,7 +904,11 @@
       "RefNO": "000000000000000",
       "Value Date": "07/06/26",
       "Credit": 4000,
-      "Closing balance": 84292.73
+      "Closing balance": 84292.73,
+      "__EMPTY_1": 46199,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "Mallayya+Security -Drinking Water",
+      "__EMPTY_4": 500
     },
     {
       "Date": "08/06/26",
@@ -787,7 +916,11 @@
       "RefNO": "000000000000000",
       "Value Date": "08/06/26",
       "Credit": 1961.06,
-      "Closing balance": 86253.79
+      "Closing balance": 86253.79,
+      "__EMPTY_1": 46199,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "Book and pen for record keeping",
+      "__EMPTY_4": 65
     },
     {
       "Date": "08/06/26",
@@ -891,11 +1024,7 @@
       "RefNO": "000000000000000",
       "Value Date": "23/06/26",
       "Credit": 4000,
-      "Closing balance": 14255.97,
-      "__EMPTY_1": 46181,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "Electricity Bill",
-      "__EMPTY_4": 17242
+      "Closing balance": 14255.97
     },
     {
       "Date": "24/06/26",
@@ -903,11 +1032,7 @@
       "RefNO": "000000000000000",
       "Value Date": "24/06/26",
       "Credit": 4000,
-      "Closing balance": 18255.97,
-      "__EMPTY_1": 46203,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Mallaiah Salary",
-      "__EMPTY_4": 10000
+      "Closing balance": 18255.97
     },
     {
       "Date": "25/06/26",
@@ -915,11 +1040,7 @@
       "RefNO": "000000000000000",
       "Value Date": "25/06/26",
       "Credit": 2000,
-      "Closing balance": 20255.97,
-      "__EMPTY_1": 46203,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Security Salary",
-      "__EMPTY_4": 13000
+      "Closing balance": 20255.97
     },
     {
       "Date": "01/07/26",
@@ -927,11 +1048,7 @@
       "RefNO": "000000000000000",
       "Value Date": "01/07/26",
       "Credit": 500,
-      "Closing balance": 20755.97,
-      "__EMPTY_1": 46203,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Housekeeping Salary",
-      "__EMPTY_4": 11000
+      "Closing balance": 20755.97
     },
     {
       "Date": "02/07/26",
@@ -940,10 +1057,10 @@
       "Value Date": "02/07/26",
       "Credit": 11961.06,
       "Closing balance": 32717.03,
-      "__EMPTY_1": 46203,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "BBMP - Garbage Pickup",
-      "__EMPTY_4": 3500
+      "__EMPTY_1": 46204,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Plumber work for 10 series",
+      "__EMPTY_4": 1500
     },
     {
       "Date": "03/07/26",
@@ -952,10 +1069,10 @@
       "Value Date": "03/07/26",
       "Credit": 15961.06,
       "Closing balance": 48678.09,
-      "__EMPTY_1": 46181,
+      "__EMPTY_1": 46220,
       "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "Common area Wifi",
-      "__EMPTY_4": 589
+      "__EMPTY_3": "Electricity Bill",
+      "__EMPTY_4": 18993
     },
     {
       "Date": "03/07/26",
@@ -964,10 +1081,10 @@
       "Value Date": "03/07/26",
       "Credit": 2000,
       "Closing balance": 50678.09,
-      "__EMPTY_1": 46195,
-      "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Generator diesel",
-      "__EMPTY_4": 4206.82
+      "__EMPTY_1": 46234,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Mallaiah Salary",
+      "__EMPTY_4": 10000
     },
     {
       "Date": "04/07/26",
@@ -976,10 +1093,10 @@
       "Value Date": "04/07/26",
       "Credit": 4000,
       "Closing balance": 54678.09,
-      "__EMPTY_1": 46195,
-      "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Security door replacement",
-      "__EMPTY_4": 6000
+      "__EMPTY_1": 46234,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Security Salary",
+      "__EMPTY_4": 13000
     },
     {
       "Date": "05/07/26",
@@ -988,10 +1105,10 @@
       "Value Date": "05/07/26",
       "Credit": 4000,
       "Closing balance": 58678.09,
-      "__EMPTY_1": 46195,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "BWSSB Bill",
-      "__EMPTY_4": 35750
+      "__EMPTY_1": 46234,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Housekeeping Salary",
+      "__EMPTY_4": 11000
     },
     {
       "Date": "06/07/26",
@@ -1000,10 +1117,10 @@
       "Value Date": "06/07/26",
       "Credit": 8000,
       "Closing balance": 66678.09,
-      "__EMPTY_1": 46199,
-      "__EMPTY_2": "Essentials",
-      "__EMPTY_3": "Mallayya+Security -Drinking Water",
-      "__EMPTY_4": 500
+      "__EMPTY_1": 46234,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BBMP - Garbage Pickup",
+      "__EMPTY_4": 3500
     },
     {
       "Date": "07/07/26",
@@ -1012,10 +1129,10 @@
       "Value Date": "07/07/26",
       "Credit": 8000,
       "Closing balance": 74678.09,
-      "__EMPTY_1": 46199,
-      "__EMPTY_2": "Essentials",
-      "__EMPTY_3": "Book and pen for record keeping",
-      "__EMPTY_4": 65
+      "__EMPTY_1": 46223,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "Common area Wifi",
+      "__EMPTY_4": 589
     },
     {
       "Date": "10/07/26",
@@ -1023,7 +1140,11 @@
       "RefNO": "000000000000000",
       "Value Date": "10/07/26",
       "Credit": 6000,
-      "Closing balance": 80678.09
+      "Closing balance": 80678.09,
+      "__EMPTY_1": 46212,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Duct area cleaning",
+      "__EMPTY_4": 400
     },
     {
       "Date": "11/07/26",
@@ -1031,7 +1152,11 @@
       "RefNO": "000000000000000",
       "Value Date": "11/07/26",
       "Credit": 2000,
-      "Closing balance": 82678.09
+      "Closing balance": 82678.09,
+      "__EMPTY_1": 46220,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BWSSB Bill",
+      "__EMPTY_4": 35750
     },
     {
       "Date": "14/07/26",
@@ -1039,7 +1164,11 @@
       "RefNO": "000000000000000",
       "Value Date": "14/07/26",
       "Credit": 1200,
-      "Closing balance": 83878.09
+      "Closing balance": 83878.09,
+      "__EMPTY_1": 46234,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "Rangoli",
+      "__EMPTY_4": 300
     },
     {
       "Date": "17/07/26",
@@ -1047,7 +1176,11 @@
       "RefNO": "0000001417118246",
       "Value Date": "17/07/26",
       "Debit": 9363,
-      "Closing balance": 74515.09
+      "Closing balance": 74515.09,
+      "__EMPTY_1": 46234,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "Mallayya+Security -Drinking Water",
+      "__EMPTY_4": 300
     },
     {
       "Date": "17/07/26",
@@ -1056,10 +1189,10 @@
       "Value Date": "17/07/26",
       "Debit": 9630,
       "Closing balance": 64885.09,
-      "__EMPTY_1": 46204,
+      "__EMPTY_1": 46234,
       "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Plumber work for 10 series",
-      "__EMPTY_4": 1500
+      "__EMPTY_3": "Garden area cleaning",
+      "__EMPTY_4": 300
     },
     {
       "Date": "17/07/26",
@@ -1067,11 +1200,7 @@
       "RefNO": "0000001417118421",
       "Value Date": "17/07/26",
       "Debit": 35750,
-      "Closing balance": 29135.09,
-      "__EMPTY_1": 46220,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "Electricity Bill",
-      "__EMPTY_4": 18993
+      "Closing balance": 29135.09
     },
     {
       "Date": "17/07/26",
@@ -1079,11 +1208,7 @@
       "RefNO": "HDFCH01133804825",
       "Value Date": "17/07/26",
       "Debit": 27089,
-      "Closing balance": 2046.09,
-      "__EMPTY_1": 46234,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Mallaiah Salary",
-      "__EMPTY_4": 10000
+      "Closing balance": 2046.09
     },
     {
       "Date": "19/07/26",
@@ -1091,11 +1216,7 @@
       "RefNO": "000000000000000",
       "Value Date": "19/07/26",
       "Credit": 6000,
-      "Closing balance": 8046.09,
-      "__EMPTY_1": 46234,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Security Salary",
-      "__EMPTY_4": 13000
+      "Closing balance": 8046.09
     },
     {
       "Date": "20/07/26",
@@ -1103,11 +1224,7 @@
       "RefNO": "KKBKH26201673549",
       "Value Date": "20/07/26",
       "Credit": 4000,
-      "Closing balance": 12046.09,
-      "__EMPTY_1": 46234,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Housekeeping Salary",
-      "__EMPTY_4": 11000
+      "Closing balance": 12046.09
     },
     {
       "Date": "20/07/26",
@@ -1115,11 +1232,7 @@
       "RefNO": "HDFCH01138082100",
       "Value Date": "20/07/26",
       "Debit": 5172,
-      "Closing balance": 6874.09,
-      "__EMPTY_1": 46234,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "BBMP - Garbage Pickup",
-      "__EMPTY_4": 3500
+      "Closing balance": 6874.09
     },
     {
       "Date": "21/07/26",
@@ -1127,11 +1240,7 @@
       "RefNO": "000000000000000",
       "Value Date": "21/07/26",
       "Credit": 7922.12,
-      "Closing balance": 14796.21,
-      "__EMPTY_1": 46223,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "Common area Wifi",
-      "__EMPTY_4": 589
+      "Closing balance": 14796.21
     },
     {
       "Date": "22/07/26",
@@ -1139,11 +1248,7 @@
       "RefNO": "000000000000000",
       "Value Date": "22/07/26",
       "Credit": 2000,
-      "Closing balance": 16796.21,
-      "__EMPTY_1": 46212,
-      "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Duct area cleaning",
-      "__EMPTY_4": 400
+      "Closing balance": 16796.21
     },
     {
       "Date": "23/07/26",
@@ -1151,11 +1256,7 @@
       "RefNO": "000000000000000",
       "Value Date": "23/07/26",
       "Credit": 2000,
-      "Closing balance": 18796.21,
-      "__EMPTY_1": 46220,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "BWSSB Bill",
-      "__EMPTY_4": 35750
+      "Closing balance": 18796.21
     },
     {
       "Date": "27/07/26",
@@ -1163,11 +1264,7 @@
       "RefNO": "000000000000000",
       "Value Date": "27/07/26",
       "Credit": 4000,
-      "Closing balance": 22796.21,
-      "__EMPTY_1": 46234,
-      "__EMPTY_2": "Essentials",
-      "__EMPTY_3": "Rangoli",
-      "__EMPTY_4": 300
+      "Closing balance": 22796.21
     },
     {
       "Date": "31/07/26",
@@ -1175,11 +1272,7 @@
       "RefNO": "000000000000000",
       "Value Date": "31/07/26",
       "Credit": 4000,
-      "Closing balance": 26796.21,
-      "__EMPTY_1": 46234,
-      "__EMPTY_2": "Essentials",
-      "__EMPTY_3": "Mallayya+Security -Drinking Water",
-      "__EMPTY_4": 300
+      "Closing balance": 26796.21
     },
     {
       "Date": "31/07/26",
@@ -1187,11 +1280,7 @@
       "RefNO": "0000621212930552",
       "Value Date": "31/07/26",
       "Debit": 10000,
-      "Closing balance": 16796.21,
-      "__EMPTY_1": 46234,
-      "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Garden area cleaning",
-      "__EMPTY_4": 300
+      "Closing balance": 16796.21
     },
     {
       "Date": "31/07/26",
@@ -1223,7 +1312,11 @@
       "RefNO": "KKBKH26213936664",
       "Value Date": "01/08/26",
       "Credit": 2000,
-      "Closing balance": 48428.93
+      "Closing balance": 48428.93,
+      "__EMPTY_1": 46246,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BWSSB Bill",
+      "__EMPTY_4": 36346
     },
     {
       "Date": "02/08/26",
@@ -1231,7 +1324,11 @@
       "RefNO": "000000000000000",
       "Value Date": "02/08/26",
       "Credit": 21961.06,
-      "Closing balance": 70389.99
+      "Closing balance": 70389.99,
+      "__EMPTY_1": 46246,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "Electricity Bill",
+      "__EMPTY_4": 18194
     },
     {
       "Date": "03/08/26",
@@ -1242,8 +1339,8 @@
       "Closing balance": 76389.99,
       "__EMPTY_1": 46246,
       "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "BWSSB Bill",
-      "__EMPTY_4": 36346
+      "__EMPTY_3": "Common area Wifi",
+      "__EMPTY_4": 589
     },
     {
       "Date": "04/08/26",
@@ -1252,10 +1349,10 @@
       "Value Date": "04/08/26",
       "Credit": 8000,
       "Closing balance": 84389.99,
-      "__EMPTY_1": 46246,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "Electricity Bill",
-      "__EMPTY_4": 18194
+      "__EMPTY_1": 46260,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Mallaiah Salary",
+      "__EMPTY_4": 10000
     },
     {
       "Date": "05/08/26",
@@ -1264,10 +1361,10 @@
       "Value Date": "05/08/26",
       "Credit": 4000,
       "Closing balance": 88389.99,
-      "__EMPTY_1": 46246,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "Common area Wifi",
-      "__EMPTY_4": 589
+      "__EMPTY_1": 46261,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Security Salary",
+      "__EMPTY_4": 13000
     },
     {
       "Date": "06/08/26",
@@ -1276,10 +1373,10 @@
       "Value Date": "06/08/26",
       "Credit": 8000,
       "Closing balance": 96389.99,
-      "__EMPTY_1": 46260,
+      "__EMPTY_1": 46261,
       "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Mallaiah Salary",
-      "__EMPTY_4": 10000
+      "__EMPTY_3": "Housekeeping Salary",
+      "__EMPTY_4": 11000
     },
     {
       "Date": "07/08/26",
@@ -1288,10 +1385,10 @@
       "Value Date": "07/08/26",
       "Credit": 2000,
       "Closing balance": 98389.99,
-      "__EMPTY_1": 46261,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Security Salary",
-      "__EMPTY_4": 13000
+      "__EMPTY_1": 46234,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BBMP - Garbage Pickup",
+      "__EMPTY_4": 3500
     },
     {
       "Date": "08/08/26",
@@ -1300,10 +1397,10 @@
       "Value Date": "08/08/26",
       "Credit": 2000,
       "Closing balance": 100389.99,
-      "__EMPTY_1": 46261,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Housekeeping Salary",
-      "__EMPTY_4": 11000
+      "__EMPTY_1": 46262,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Pest controlling by Mallaiah",
+      "__EMPTY_4": 3000
     },
     {
       "Date": "09/08/26",
@@ -1312,10 +1409,10 @@
       "Value Date": "09/08/26",
       "Credit": 4000,
       "Closing balance": 104389.99,
-      "__EMPTY_1": 46234,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "BBMP - Garbage Pickup",
-      "__EMPTY_4": 3500
+      "__EMPTY_1": 46262,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Duct area cleaning",
+      "__EMPTY_4": 400
     },
     {
       "Date": "12/08/26",
@@ -1325,9 +1422,9 @@
       "Credit": 1961.06,
       "Closing balance": 106351.05,
       "__EMPTY_1": 46262,
-      "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Pest controlling by Mallaiah",
-      "__EMPTY_4": 3000
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "Mallayya+Security -Drinking Water",
+      "__EMPTY_4": 300
     },
     {
       "Date": "12/08/26",
@@ -1338,8 +1435,8 @@
       "Closing balance": 70005.05,
       "__EMPTY_1": 46262,
       "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Duct area cleaning",
-      "__EMPTY_4": 400
+      "__EMPTY_3": "Lift half year maintenance",
+      "__EMPTY_4": 28759.89
     },
     {
       "Date": "12/08/26",
@@ -1350,7 +1447,7 @@
       "Closing balance": 60660.05,
       "__EMPTY_1": 46262,
       "__EMPTY_2": "Essentials",
-      "__EMPTY_3": "Mallayya+Security -Drinking Water",
+      "__EMPTY_3": "Broomstick",
       "__EMPTY_4": 300
     },
     {
@@ -1359,11 +1456,7 @@
       "RefNO": "0000001419203015",
       "Value Date": "12/08/26",
       "Debit": 8849,
-      "Closing balance": 51811.05,
-      "__EMPTY_1": 46262,
-      "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Lift half year maintenance",
-      "__EMPTY_4": 28759.89
+      "Closing balance": 51811.05
     },
     {
       "Date": "12/08/26",
@@ -1371,11 +1464,7 @@
       "RefNO": "HDFCH01192879456",
       "Value Date": "12/08/26",
       "Debit": 4089,
-      "Closing balance": 47722.05,
-      "__EMPTY_1": 46262,
-      "__EMPTY_2": "Essentials",
-      "__EMPTY_3": "Broomstick",
-      "__EMPTY_4": 300
+      "Closing balance": 47722.05
     },
     {
       "Date": "15/08/26",
@@ -1735,7 +1824,11 @@
       "RefNO": "HDFCH01297174345",
       "Value Date": "01/10/26",
       "Debit": 12200,
-      "Closing balance": 3631.34
+      "Closing balance": 3631.34,
+      "__EMPTY_1": 46326,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Mallaiah Salary",
+      "__EMPTY_4": 10000
     },
     {
       "Date": "02/10/26",
@@ -1743,7 +1836,11 @@
       "RefNO": "000000000000000",
       "Value Date": "02/10/26",
       "Credit": 29961.06,
-      "Closing balance": 33592.4
+      "Closing balance": 33592.4,
+      "__EMPTY_1": 46326,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Security Salary",
+      "__EMPTY_4": 13000
     },
     {
       "Date": "03/10/26",
@@ -1751,7 +1848,11 @@
       "RefNO": "000000000000000",
       "Value Date": "03/10/26",
       "Credit": 6000,
-      "Closing balance": 39592.4
+      "Closing balance": 39592.4,
+      "__EMPTY_1": 46326,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Housekeeping Salary",
+      "__EMPTY_4": 11000
     },
     {
       "Date": "03/10/26",
@@ -1759,7 +1860,11 @@
       "RefNO": "0000000130405694",
       "Value Date": "03/10/26",
       "Credit": 2000,
-      "Closing balance": 41592.4
+      "Closing balance": 41592.4,
+      "__EMPTY_1": 46326,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BBMP - Garbage Pickup",
+      "__EMPTY_4": 3500
     },
     {
       "Date": "04/10/26",
@@ -1767,7 +1872,11 @@
       "RefNO": "000000000000000",
       "Value Date": "04/10/26",
       "Credit": 2000,
-      "Closing balance": 43592.4
+      "Closing balance": 43592.4,
+      "__EMPTY_1": 46305,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BWSSB Bill",
+      "__EMPTY_4": 35750
     },
     {
       "Date": "05/10/26",
@@ -1776,10 +1885,10 @@
       "Value Date": "05/10/26",
       "Credit": 2000,
       "Closing balance": 45592.4,
-      "__EMPTY_1": 46326,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Mallaiah Salary",
-      "__EMPTY_4": 10000
+      "__EMPTY_1": 46305,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "Electricity Bill",
+      "__EMPTY_4": 16236
     },
     {
       "Date": "06/10/26",
@@ -1788,10 +1897,10 @@
       "Value Date": "06/10/26",
       "Credit": 14000,
       "Closing balance": 59592.4,
-      "__EMPTY_1": 46326,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Security Salary",
-      "__EMPTY_4": 13000
+      "__EMPTY_1": 46302,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "Common area Wifi",
+      "__EMPTY_4": 589
     },
     {
       "Date": "06/10/26",
@@ -1800,10 +1909,10 @@
       "Value Date": "06/10/26",
       "Credit": 4000,
       "Closing balance": 63592.4,
-      "__EMPTY_1": 46326,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Housekeeping Salary",
-      "__EMPTY_4": 11000
+      "__EMPTY_1": 46302,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Transformer battery replacement",
+      "__EMPTY_4": 10500
     },
     {
       "Date": "06/10/26",
@@ -1812,10 +1921,10 @@
       "Value Date": "06/10/26",
       "Debit": 10000,
       "Closing balance": 53592.4,
-      "__EMPTY_1": 46326,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "BBMP - Garbage Pickup",
-      "__EMPTY_4": 3500
+      "__EMPTY_1": 46313,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "Front desk CCTV monitor",
+      "__EMPTY_4": 2591
     },
     {
       "Date": "09/10/26",
@@ -1824,10 +1933,10 @@
       "Value Date": "09/10/26",
       "Credit": 2000,
       "Closing balance": 55592.4,
-      "__EMPTY_1": 46305,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "BWSSB Bill",
-      "__EMPTY_4": 35750
+      "__EMPTY_1": 46313,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "BESCOM yearly festival payment",
+      "__EMPTY_4": 1000
     },
     {
       "Date": "10/10/26",
@@ -1836,10 +1945,10 @@
       "Value Date": "10/10/26",
       "Debit": 35750,
       "Closing balance": 19842.4,
-      "__EMPTY_1": 46305,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "Electricity Bill",
-      "__EMPTY_4": 16236
+      "__EMPTY_1": 46313,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "BBMP yearly festival payment",
+      "__EMPTY_4": 500
     },
     {
       "Date": "10/10/26",
@@ -1848,10 +1957,10 @@
       "Value Date": "10/10/26",
       "Debit": 7816,
       "Closing balance": 12026.4,
-      "__EMPTY_1": 46302,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "Common area Wifi",
-      "__EMPTY_4": 589
+      "__EMPTY_1": 46313,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "Tape, pin and lamination",
+      "__EMPTY_4": 140
     },
     {
       "Date": "10/10/26",
@@ -1859,11 +1968,7 @@
       "RefNO": "0000009423848150",
       "Value Date": "10/10/26",
       "Debit": 8420,
-      "Closing balance": 3606.4,
-      "__EMPTY_1": 46302,
-      "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Transformer battery replacement",
-      "__EMPTY_4": 10500
+      "Closing balance": 3606.4
     },
     {
       "Date": "10/10/26",
@@ -1871,11 +1976,7 @@
       "RefNO": "HDFCH01322042092",
       "Value Date": "10/10/26",
       "Debit": 1089,
-      "Closing balance": 2517.4,
-      "__EMPTY_1": 46313,
-      "__EMPTY_2": "Essentials",
-      "__EMPTY_3": "Front desk CCTV monitor",
-      "__EMPTY_4": 2591
+      "Closing balance": 2517.4
     },
     {
       "Date": "11/10/26",
@@ -1883,11 +1984,7 @@
       "RefNO": "000000000000000",
       "Value Date": "11/10/26",
       "Credit": 2000,
-      "Closing balance": 4517.4,
-      "__EMPTY_1": 46313,
-      "__EMPTY_2": "Essentials",
-      "__EMPTY_3": "BESCOM yearly festival payment",
-      "__EMPTY_4": 1000
+      "Closing balance": 4517.4
     },
     {
       "Date": "12/10/26",
@@ -1895,11 +1992,7 @@
       "RefNO": "000000000000000",
       "Value Date": "12/10/26",
       "Credit": 2000,
-      "Closing balance": 6517.4,
-      "__EMPTY_1": 46313,
-      "__EMPTY_2": "Essentials",
-      "__EMPTY_3": "BBMP yearly festival payment",
-      "__EMPTY_4": 500
+      "Closing balance": 6517.4
     },
     {
       "Date": "13/10/26",
@@ -1907,11 +2000,7 @@
       "RefNO": "000000000000000",
       "Value Date": "13/10/26",
       "Credit": 9961.06,
-      "Closing balance": 16478.46,
-      "__EMPTY_1": 46313,
-      "__EMPTY_2": "Essentials",
-      "__EMPTY_3": "Tape, pin and lamination",
-      "__EMPTY_4": 140
+      "Closing balance": 16478.46
     },
     {
       "Date": "20/10/26",
@@ -1983,7 +2072,11 @@
       "RefNO": "000000000000000",
       "Value Date": "02/11/26",
       "Credit": 20451.32,
-      "Closing balance": 29843.02
+      "Closing balance": 29843.02,
+      "__EMPTY_1": 46356,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Mallaiah Salary",
+      "__EMPTY_4": 10000
     },
     {
       "Date": "03/11/26",
@@ -1991,7 +2084,11 @@
       "RefNO": "000000000000000",
       "Value Date": "03/11/26",
       "Credit": 17500,
-      "Closing balance": 47343.02
+      "Closing balance": 47343.02,
+      "__EMPTY_1": 46356,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Security Salary",
+      "__EMPTY_4": 13000
     },
     {
       "Date": "03/11/26",
@@ -1999,7 +2096,11 @@
       "RefNO": "HDFCH01377078139",
       "Value Date": "03/11/26",
       "Debit": 2500,
-      "Closing balance": 44843.02
+      "Closing balance": 44843.02,
+      "__EMPTY_1": 46356,
+      "__EMPTY_2": "Salary",
+      "__EMPTY_3": "Housekeeping Salary",
+      "__EMPTY_4": 11000
     },
     {
       "Date": "04/11/26",
@@ -2007,7 +2108,11 @@
       "RefNO": "000000000000000",
       "Value Date": "04/11/26",
       "Credit": 2500,
-      "Closing balance": 47343.02
+      "Closing balance": 47343.02,
+      "__EMPTY_1": 46356,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BBMP - Garbage Pickup",
+      "__EMPTY_4": 3500
     },
     {
       "Date": "05/11/26",
@@ -2015,7 +2120,11 @@
       "RefNO": "000000000000000",
       "Value Date": "05/11/26",
       "Credit": 12451.32,
-      "Closing balance": 59794.34
+      "Closing balance": 59794.34,
+      "__EMPTY_1": 46328,
+      "__EMPTY_2": "Essentials",
+      "__EMPTY_3": "Rangoli",
+      "__EMPTY_4": 300
     },
     {
       "Date": "06/11/26",
@@ -2023,7 +2132,11 @@
       "RefNO": "000000000000000",
       "Value Date": "06/11/26",
       "Credit": 5000,
-      "Closing balance": 64794.34
+      "Closing balance": 64794.34,
+      "__EMPTY_1": 46328,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "Common area Wifi",
+      "__EMPTY_4": 589
     },
     {
       "Date": "07/11/26",
@@ -2031,7 +2144,11 @@
       "RefNO": "000000000000000",
       "Value Date": "07/11/26",
       "Credit": 5499,
-      "Closing balance": 70293.34
+      "Closing balance": 70293.34,
+      "__EMPTY_1": 46336,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Duct area cleaning",
+      "__EMPTY_4": 400
     },
     {
       "Date": "08/11/26",
@@ -2040,10 +2157,10 @@
       "Value Date": "08/11/26",
       "Credit": 5000,
       "Closing balance": 75293.34,
-      "__EMPTY_1": 46356,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Mallaiah Salary",
-      "__EMPTY_4": 10000
+      "__EMPTY_1": 46331,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Generator diesel",
+      "__EMPTY_4": 4206.82
     },
     {
       "Date": "10/11/26",
@@ -2052,10 +2169,10 @@
       "Value Date": "10/11/26",
       "Credit": 5000,
       "Closing balance": 80293.34,
-      "__EMPTY_1": 46356,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Security Salary",
-      "__EMPTY_4": 13000
+      "__EMPTY_1": 46333,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Deepavali bonus to security",
+      "__EMPTY_4": 4000
     },
     {
       "Date": "10/11/26",
@@ -2064,10 +2181,10 @@
       "Value Date": "10/11/26",
       "Debit": 35750,
       "Closing balance": 44543.34,
-      "__EMPTY_1": 46356,
-      "__EMPTY_2": "Salary",
-      "__EMPTY_3": "Housekeeping Salary",
-      "__EMPTY_4": 11000
+      "__EMPTY_1": 46336,
+      "__EMPTY_2": "Usage bill",
+      "__EMPTY_3": "BWSSB Bill",
+      "__EMPTY_4": 35750
     },
     {
       "Date": "10/11/26",
@@ -2076,10 +2193,10 @@
       "Value Date": "10/11/26",
       "Debit": 8242,
       "Closing balance": 36301.34,
-      "__EMPTY_1": 46356,
+      "__EMPTY_1": 46336,
       "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "BBMP - Garbage Pickup",
-      "__EMPTY_4": 3500
+      "__EMPTY_3": "Electricity Bill",
+      "__EMPTY_4": 16946
     },
     {
       "Date": "10/11/26",
@@ -2088,10 +2205,10 @@
       "Value Date": "10/11/26",
       "Debit": 8704,
       "Closing balance": 27597.34,
-      "__EMPTY_1": 46328,
-      "__EMPTY_2": "Essentials",
-      "__EMPTY_3": "Rangoli",
-      "__EMPTY_4": 300
+      "__EMPTY_1": 46338,
+      "__EMPTY_2": "Maintenance",
+      "__EMPTY_3": "Water tank cleaning",
+      "__EMPTY_4": 8000
     },
     {
       "Date": "10/11/26",
@@ -2100,76 +2217,98 @@
       "Value Date": "10/11/26",
       "Debit": 12996,
       "Closing balance": 14601.34,
-      "__EMPTY_1": 46328,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "Common area Wifi",
-      "__EMPTY_4": 589
-    },
-    {
-      "__EMPTY_1": 46336,
-      "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Duct area cleaning",
-      "__EMPTY_4": 400
-    },
-    {
-      "__EMPTY_1": 46331,
-      "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Generator diesel",
-      "__EMPTY_4": 4206.82
-    },
-    {
-      "__EMPTY_1": 46333,
-      "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Deepavali bonus to security",
-      "__EMPTY_4": 4000
-    },
-    {
-      "__EMPTY_1": 46336,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "BWSSB Bill",
-      "__EMPTY_4": 35750
-    },
-    {
-      "__EMPTY_1": 46336,
-      "__EMPTY_2": "Usage bill",
-      "__EMPTY_3": "Electricity Bill",
-      "__EMPTY_4": 16946
-    },
-    {
-      "__EMPTY_1": 46338,
-      "__EMPTY_2": "Maintenance",
-      "__EMPTY_3": "Water tank cleaning",
-      "__EMPTY_4": 8000
-    },
-    {
       "__EMPTY_1": 46339,
       "__EMPTY_2": "Maintenance",
       "__EMPTY_3": "Ground floor light installation",
       "__EMPTY_4": 835
     },
     {
+      "Date": "13/11/26",
+      "Narratoin": "UPI SETTLEMENT -CNT784- 13/11/26",
+      "RefNO": "000000000000000",
+      "Value Date": "13/11/26",
+      "Credit": 2500,
+      "Closing balance": 17101.34,
       "__EMPTY_1": 46340,
       "__EMPTY_2": "Essentials",
       "__EMPTY_3": "Floor cleaning liquid",
       "__EMPTY_4": 1143
     },
     {
+      "Date": "13/11/26",
+      "Narratoin": "00761610125371-TPT-HDFC3B609506D128-PRAVALLI S",
+      "RefNO": "0000000428636296",
+      "Value Date": "13/11/26",
+      "Credit": 2500,
+      "Closing balance": 19601.34,
       "__EMPTY_1": 46339,
       "__EMPTY_2": "Maintenance",
       "__EMPTY_3": "Dustbin area closer work",
       "__EMPTY_4": 5000
     },
     {
+      "Date": "15/11/26",
+      "Narratoin": "UPI SETTLEMENT -CNT784- 15/11/26",
+      "RefNO": "000000000000000",
+      "Value Date": "15/11/26",
+      "Credit": 2500,
+      "Closing balance": 22101.34,
       "__EMPTY_1": 46338,
       "__EMPTY_2": "Maintenance",
       "__EMPTY_3": "Gym & party hall lock installation",
       "__EMPTY_4": 886
     },
     {
+      "Date": "15/11/26",
+      "Narratoin": "NEFT DR-UBIN0920304-ARUNA K S-NETBANK, MUM-HDFCH01407910724-ALL WORK",
+      "RefNO": "HDFCH01407910724",
+      "Value Date": "15/11/26",
+      "Debit": 16442,
+      "Closing balance": 5659.34,
       "__EMPTY_1": 46341,
       "__EMPTY_2": "Essentials",
       "__EMPTY_3": "Broomstick",
       "__EMPTY_4": 578
+    },
+    {
+      "Date": "16/11/26",
+      "Narratoin": "NEFT CR-KKBK0000958-P VIJAY KUMAR-PINERIDGE  RESIDENTS WELFARE ASSOC-KKBKH26320955189",
+      "RefNO": "KKBKH26320955189",
+      "Value Date": "16/11/26",
+      "Credit": 5000,
+      "Closing balance": 10659.34
+    },
+    {
+      "Date": "17/11/26",
+      "Narratoin": "UPI SETTLEMENT -CNT784- 17/11/26",
+      "RefNO": "000000000000000",
+      "Value Date": "17/11/26",
+      "Credit": 4951.32,
+      "Closing balance": 15610.66
+    },
+    {
+      "Date": "18/11/26",
+      "Narratoin": "UPI SETTLEMENT -CNT784- 18/11/26",
+      "RefNO": "000000000000000",
+      "Value Date": "18/11/26",
+      "Credit": 5000,
+      "Closing balance": 20610.66
+    },
+    {
+      "Date": "19/11/26",
+      "Narratoin": "UPI SETTLEMENT -CNT784- 19/11/26",
+      "RefNO": "000000000000000",
+      "Value Date": "19/11/26",
+      "Credit": 7500,
+      "Closing balance": 28110.66
+    },
+    {
+      "Date": "23/11/26",
+      "Narratoin": "UPI SETTLEMENT -CNT784- 23/11/26",
+      "RefNO": "000000000000000",
+      "Value Date": "23/11/26",
+      "Credit": 4500,
+      "Closing balance": 32610.66
     }
   ],
   "Expenses April 2026": [
@@ -5418,7 +5557,7 @@
       "Description": "Security Salary",
       "Amount": 13000,
       "__EMPTY_1": "Total collection for the month",
-      "__EMPTY_2": 107500
+      "__EMPTY_2": 119500
     },
     {
       "Date": 46356,
@@ -5434,7 +5573,7 @@
       "Description": "BBMP - Garbage Pickup",
       "Amount": 3500,
       "__EMPTY_1": "Actual left in account as on last day of the month",
-      "__EMPTY_2": -54791.15000000001
+      "__EMPTY_2": -42791.15000000001
     },
     {
       "Date": 46328,
@@ -5442,7 +5581,7 @@
       "Description": "Rangoli",
       "Amount": 300,
       "__EMPTY_1": "What we are telling left in account as on last day of the month",
-      "__EMPTY_2": 50254.84999999998
+      "__EMPTY_2": 62254.84999999998
     },
     {
       "Date": 46336,
@@ -5519,350 +5658,350 @@
   ],
   "Maintenance November 2026": [
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": "G01",
       "Owner Name": "Sahajahan",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": "G02",
       "Owner Name": "Anoop Ashok",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": "G03",
       "Owner Name": "Bhandari Prakash",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": "G04",
       "Owner Name": "Rajesh",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": "G05",
       "Owner Name": "Ravi Kishore",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": "G06",
       "Owner Name": "Balachinappa",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": "G07",
       "Owner Name": "Mohammed Fazi",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": "G08",
       "Owner Name": "Vasudevaraju",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 500,
+      "Amount Paid": 2000
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": "G09",
       "Owner Name": "Manujanth Veera",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": "G10",
       "Owner Name": "Ashwath Reddy",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 101,
       "Owner Name": "Nagesh",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 102,
       "Owner Name": "Venkatesh Reddy",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 103,
       "Owner Name": "Charan",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 104,
       "Owner Name": "Seema Kamath",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 105,
       "Owner Name": "Ravi Kishore",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 106,
       "Owner Name": "Siva Prasad Bangaru",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 107,
       "Owner Name": "Ramamurthy N S",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 108,
       "Owner Name": "Seshadri Seetharamaiah",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 109,
       "Owner Name": "Varun",
       "Amount Due": 2500,
       "Amount Paid": 0
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 110,
       "Owner Name": "Venkat Reddy",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 201,
       "Owner Name": "Ramana SS Paradise",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 202,
       "Owner Name": "Hemanth Ravindra",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 203,
       "Owner Name": "Chandan",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 204,
       "Owner Name": "Arun Katte",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 205,
       "Owner Name": "Swetha Krishnappa",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 206,
       "Owner Name": "Madhusudhan Reddy",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 207,
       "Owner Name": "Rama Tejaswi Karipeddi",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 208,
       "Owner Name": "Madhu Rao",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 209,
       "Owner Name": "Jagadish Gopalaiah",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 210,
       "Owner Name": "Venkat Reddy",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 301,
       "Owner Name": "Athmaram",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 302,
       "Owner Name": "Prasad Gupta",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 303,
       "Owner Name": "Prasad Gupta",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 304,
       "Owner Name": "Sridhar Reddy",
       "Amount Due": 2500,
       "Amount Paid": 0
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 305,
       "Owner Name": "Akash C Y",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 306,
       "Owner Name": "Marineni Prasad",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 307,
       "Owner Name": "Athmaram",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 308,
       "Owner Name": "Athmaram",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 309,
       "Owner Name": "Narayanaswamy Reddy",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 310,
       "Owner Name": "Prasad Gupta",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 401,
       "Owner Name": "Vijay Kumar Pentam",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 402,
       "Owner Name": "Srivalli",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 403,
       "Owner Name": "Sridhar Reddy",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 404,
       "Owner Name": "Madhu Rao",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 405,
       "Owner Name": "Madhavi",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 406,
       "Owner Name": "Purushotham Reddy",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 407,
       "Owner Name": "Sabitha",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 408,
       "Owner Name": "Naren",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 409,
       "Owner Name": "Shesh Raj Arval",
       "Amount Due": 0,
       "Amount Paid": 2500
     },
     {
-      "Month": 46296,
+      "Month": 46327,
       "Flat No": 410,
       "Owner Name": "Vijay Kumar Pentam",
       "Amount Due": 0,
