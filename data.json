@@ -6139,7 +6139,7 @@
       "Description": "Security Salary",
       "Amount": 13000,
       "__EMPTY_1": "Total collection for the month",
-      "__EMPTY_2": 75000
+      "__EMPTY_2": 77500
     },
     {
       "Date": 46387,
@@ -6155,7 +6155,7 @@
       "Description": "BBMP - Garbage Pickup",
       "Amount": 3500,
       "__EMPTY_1": "Actual left in account as on last day of the month",
-      "__EMPTY_2": -57860.15000000001
+      "__EMPTY_2": -55360.15000000001
     },
     {
       "Date": 46364,
@@ -6163,7 +6163,7 @@
       "Description": "Common area Wifi",
       "Amount": 589,
       "__EMPTY_1": "What we are telling left in account as on last day of the month",
-      "__EMPTY_2": 47185.84999999998
+      "__EMPTY_2": 49685.84999999998
     },
     {
       "Date": 46364,
@@ -6237,8 +6237,8 @@
       "Month": 46357,
       "Flat No": "G07",
       "Owner Name": "Mohammed Fazi",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
       "Month": 46357,
