@@ -44,6 +44,23 @@
   .month-picker label { font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--text-muted); font-weight: 600; }
   .month-picker select { background: var(--surface2); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 9px 14px; font-size: 14px; font-family: 'DM Sans', sans-serif; font-weight: 500; cursor: pointer; outline: none; transition: border-color 0.2s; min-width: 160px; }
   .month-picker select:focus { border-color: var(--gold); }
+  
+    /* Year + Month filters */
+  .filters { display: flex; gap: 14px; align-items: flex-end; }
+  .month-picker { display: flex; flex-direction: column; gap: 6px; }
+  .month-picker select { min-width: 140px; }
+
+  /* Last refreshed pill */
+  .last-refreshed { display: inline-flex; align-items: center; gap: 7px; margin-top: 10px; background: rgba(52,211,153,0.07); border: 1px solid rgba(52,211,153,0.18); border-radius: 20px; padding: 5px 12px; font-size: 11px; color: var(--text-dim); font-weight: 500; letter-spacing: 0.3px; }
+  .last-refreshed .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); flex-shrink: 0; animation: pulse 2s ease-in-out infinite; }
+  .last-refreshed .refresh-label { color: var(--text-muted); }
+  .last-refreshed .refresh-date { color: var(--green); font-weight: 600; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+  /* Notice cards: allow a 4th card, and a green variant */
+  .notice-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .notice-card.notice-green { background: rgba(52,211,153,0.05); border-color: rgba(52,211,153,0.2); }
+  .notice-card.notice-green h4 { color: #34d399; }
 
   /* Main */
   .main { padding: 32px 40px; max-width: 1400px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
@@ -162,8 +179,6 @@
   .notice-card.notice-purple h4 { color: #a78bfa; }
   .notice-card p { font-size: 12.5px; color: var(--text-muted); line-height: 1.75; margin: 0; }
   .notice-card p strong { color: var(--text-dim); font-weight: 600; }
-  @media (max-width: 1100px) { .notice-grid { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 600px)  { .notice-grid { grid-template-columns: 1fr; } }
 
   /* Error */
   .error-screen { display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 40px; }
@@ -206,12 +221,22 @@
       <span class="pin">📍</span>
       <span>19th Cross, KV Jairam Road, Amruthahalli (P), Opp. SBI Jnana Jyothi Training Centre, Jakkuru Main Road, Bengaluru – 560092</span>
     </div>
+	    <div class="last-refreshed" id="lastRefreshed" style="display:none;">
+      <span class="dot"></span>
+      <span class="refresh-label">Data last updated:</span>
+      <span class="refresh-date" id="refreshDate">—</span>
+    </div>
   </div>
-  <div class="month-picker">
-    <label>Period</label>
-    <select id="monthSelect"></select>
+  <div class="filters">
+    <div class="month-picker">
+      <label for="yearSelect">Year</label>
+      <select id="yearSelect"></select>
+    </div>
+    <div class="month-picker">
+      <label for="monthSelect">Month</label>
+      <select id="monthSelect"></select>
+    </div>
   </div>
-</div>
 
 <div class="main">
 
@@ -356,6 +381,12 @@
   <div class="notice-section">
     <div class="section-label">Important Information</div>
     <div class="notice-grid">
+	
+	  <div class="notice-card notice-green">
+        <div class="notice-icon">🔄</div>
+        <h4>Last Data Refresh</h4>
+        <p id="noticeRefreshText">Checking when the data was last updated…</p>
+      </div>
 
       <div class="notice-card notice-yellow">
         <div class="notice-icon">🕐</div>
@@ -396,6 +427,7 @@ document.addEventListener("DOMContentLoaded", function () {
   document.getElementById("qrImg").src = "data:image/jpeg;base64," + QR_B64;
 
   let workbookData = {};
+  let entries = [];            // [{label, year, month}]
   let expenseChartObj = null, expenseDescriptionChartObj = null, collectionChartObj = null;
 
   const CHART_COLORS = [
@@ -404,27 +436,129 @@ document.addEventListener("DOMContentLoaded", function () {
     '#6ee7b7','#93c5fd','#fca5a5','#86efac','#c084fc'
   ];
 
-  fetch("data.json")
-    .then(r => { if (!r.ok) throw new Error("Could not load data.json"); return r.json(); })
-    .then(data => { workbookData = data; populateMonths(); })
+  /* ───────── Last refreshed (from data.json's GitHub upload date) ───────── */
+  const GH_OWNER = "arunkatteks";
+  const GH_REPO  = "pine-ridge-apartment-dashboard";
+  const GH_FILE  = "data.json";   // path of data.json inside the repo
+
+  function formatRefreshDate(date) {
+    // Always shown in IST so every resident sees the same date
+    const parts = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Asia/Kolkata", weekday: "long", day: "2-digit", month: "2-digit", year: "numeric"
+    }).formatToParts(date);
+    const get = t => (parts.find(p => p.type === t) || {}).value;
+    return `${get("weekday")}, ${get("day")}-${get("month")}-${get("year")}`;
+  }
+
+  function showRefreshDate(date) {
+    if (!date || isNaN(date)) return;
+    const text = formatRefreshDate(date);
+    document.getElementById("refreshDate").textContent = text;
+    document.getElementById("lastRefreshed").style.display = "inline-flex";
+    document.getElementById("noticeRefreshText").innerHTML =
+      `The data on this page was last refreshed on <strong>${text}</strong>. ` +
+      `Payments made after this date will appear in the next refresh.`;
+  }
+
+  async function loadRefreshDate(headerValue) {
+    try {
+      const url = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/commits?path=${encodeURIComponent(GH_FILE)}&per_page=1`;
+      const res = await fetch(url, { headers: { Accept: "application/vnd.github+json" } });
+      if (res.ok) {
+        const commits = await res.json();
+        if (commits.length) { showRefreshDate(new Date(commits[0].commit.committer.date)); return; }
+      }
+    } catch (e) { /* fall through to header */ }
+    if (headerValue) showRefreshDate(new Date(headerValue));
+  }
+
+  /* ───────── Load data ───────── */
+  fetch("data.json", { cache: "no-cache" })
+    .then(r => {
+      if (!r.ok) throw new Error("Could not load data.json");
+      loadRefreshDate(r.headers.get("Last-Modified"));
+      return r.json();
+    })
+    .then(data => { workbookData = data; setupFilters(); })
     .catch(error => {
       document.body.innerHTML = `<div class="error-screen"><div class="error-box"><h2>Dashboard Error</h2><p>${error.message}</p></div></div>`;
     });
 
-  function populateMonths() {
+  /* ───────── Year + Month filters ───────── */
+  const MONTH_NAMES = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+
+  function parseLabel(label) {
+    const s = label.toLowerCase();
+    let month = -1;
+    for (let i = 0; i < 12; i++) {
+      if (new RegExp("\\b" + MONTH_NAMES[i].slice(0, 3).toLowerCase()).test(s)) { month = i; break; }
+    }
+    if (month < 0) {                                   // numeric fallback like 2026-11
+      const n = s.match(/\b(20\d{2})[-\/ ](\d{1,2})\b/);
+      if (n && +n[2] >= 1 && +n[2] <= 12) month = +n[2] - 1;
+    }
+    let year = null;
+    const y4 = s.match(/\b(20\d{2})\b/);
+    if (y4) year = +y4[1];
+    else { const y2 = s.match(/[-'\s](\d{2})\b/); if (y2) year = 2000 + +y2[1]; }
+    return { month, year };
+  }
+
+  function setupFilters() {
+    entries = Object.keys(workbookData)
+      .filter(sheet => sheet.toLowerCase().includes("expenses"))
+      .map(sheet => {
+        const label = sheet.replace(/expenses/i, "").trim();
+        return Object.assign({ label }, parseLabel(label));
+      });
+
+    const yearSelect = document.getElementById("yearSelect");
     const monthSelect = document.getElementById("monthSelect");
-    const months = [];
-    Object.keys(workbookData).forEach(sheet => {
-      if (sheet.toLowerCase().includes("expenses")) months.push(sheet.replace(/expenses/i, "").trim());
-    });
-    monthSelect.innerHTML = "";
-    months.forEach(month => {
+
+    const years = [...new Set(entries.map(e => e.year))]
+      .sort((a, b) => (b === null) - (a === null) || b - a);   // newest first, unknown last
+    yearSelect.innerHTML = "";
+    years.forEach(y => {
       const opt = document.createElement("option");
-      opt.value = month; opt.textContent = month;
+      opt.value = String(y);
+      opt.textContent = y === null ? "All" : y;
+      yearSelect.appendChild(opt);
+    });
+    if (years.length === 1 && years[0] === null) yearSelect.closest(".month-picker").style.display = "none";
+
+    // Default: the current calendar month if it exists, otherwise the latest month available
+    const now = new Date();
+    const current = entries.find(e => e.year === now.getFullYear() && e.month === now.getMonth());
+    const latest = entries.slice().sort(byNewest)[0];
+    const start = current || latest;
+    if (!start) return;
+
+    yearSelect.value = String(start.year);
+    fillMonths(start.year, start.label);
+
+    yearSelect.addEventListener("change", function () {
+      const y = this.value === "null" ? null : +this.value;
+      const cur = entries.find(e => e.year === y && e.year === now.getFullYear() && e.month === now.getMonth());
+      fillMonths(y, cur ? cur.label : null);
+    });
+    monthSelect.addEventListener("change", function () { loadMonth(this.value); });
+  }
+
+  function byNewest(a, b) { return ((b.year || 0) - (a.year || 0)) || (b.month - a.month); }
+
+  function fillMonths(year, preferredLabel) {
+    const monthSelect = document.getElementById("monthSelect");
+    const list = entries.filter(e => e.year === year).sort(byNewest);   // newest month first
+    monthSelect.innerHTML = "";
+    list.forEach(e => {
+      const opt = document.createElement("option");
+      opt.value = e.label;
+      opt.textContent = e.month >= 0 ? MONTH_NAMES[e.month] : e.label;
       monthSelect.appendChild(opt);
     });
-    if (months.length > 0) loadMonth(months[0]);
-    monthSelect.addEventListener("change", function () { loadMonth(this.value); });
+    if (!list.length) return;
+    monthSelect.value = preferredLabel && list.some(e => e.label === preferredLabel) ? preferredLabel : list[0].label;
+    loadMonth(monthSelect.value);
   }
 
   function loadMonth(month) {
@@ -437,6 +571,8 @@ document.addEventListener("DOMContentLoaded", function () {
     renderTable(collection);
     renderDefaulters(collection, month);
   }
+
+  /* ───────── Everything below is unchanged from your current file ───────── */
 
   function renderSummary(expenses, collection) {
     let openingBalance = 0;
