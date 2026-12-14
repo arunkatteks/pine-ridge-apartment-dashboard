@@ -55,7 +55,6 @@
   .last-refreshed .refresh-label { color: var(--text-muted); white-space: nowrap; }
   .last-refreshed .refresh-date { color: var(--green); font-weight: 600; white-space: nowrap; }
   @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
-  .notice-grid { grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
   .notice-card { min-width: 0; }
   .notice-card.notice-green { background: rgba(52,211,153,0.05); border-color: rgba(52,211,153,0.2); }
   .notice-card.notice-green h4 { color: #34d399; }
@@ -219,6 +218,9 @@
     .table-container { -webkit-overflow-scrolling: touch; }
     .table-container table { min-width: 560px; }
   }
+  /* Notice grid: placed last so it overrides the original 3-column rule */
+  .notice-grid { grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
+  @media (max-width: 600px) { .notice-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
