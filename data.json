@@ -6255,7 +6255,7 @@
       "Description": "Security Salary",
       "Amount": 13000,
       "__EMPTY_1": "Total collection for the month",
-      "__EMPTY_2": 92500
+      "__EMPTY_2": 97500
     },
     {
       "Date": 46387,
@@ -6271,7 +6271,7 @@
       "Description": "BBMP - Garbage Pickup",
       "Amount": 3500,
       "__EMPTY_1": "Actual left in account as on last day of the month",
-      "__EMPTY_2": -58933.15000000001
+      "__EMPTY_2": -53933.15000000001
     },
     {
       "Date": 46364,
@@ -6279,7 +6279,7 @@
       "Description": "Common area Wifi",
       "Amount": 589,
       "__EMPTY_1": "What we are telling left in account as on last day of the month",
-      "__EMPTY_2": 46112.84999999998
+      "__EMPTY_2": 51112.84999999998
     },
     {
       "Date": 46370,
@@ -6530,8 +6530,8 @@
       "Month": 46357,
       "Flat No": 208,
       "Owner Name": "Madhu Rao",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
       "Month": 46357,
@@ -6642,8 +6642,8 @@
       "Month": 46357,
       "Flat No": 404,
       "Owner Name": "Madhu Rao",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
       "Month": 46357,
