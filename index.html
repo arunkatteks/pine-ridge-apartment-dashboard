@@ -324,6 +324,7 @@
   .table-meta { padding: 10px 20px 0; font-size: 12px; color: var(--text-muted); }
   .table-legend { padding: 10px 20px 14px; font-size: 12px; color: var(--text-muted); display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
   .table-legend span { display: inline-flex; align-items: center; gap: 6px; }
+  td:last-child, th:last-child { white-space: nowrap; }
   tbody tr.row-mine { box-shadow: inset 3px 0 0 var(--gold); background: var(--gold-dim); }
   td.empty-row { text-align: center; color: var(--text-muted); padding: 28px; }
 
@@ -356,7 +357,9 @@
     .header-meta { flex-direction: column; align-items: stretch; }
     .header-actions { margin-left: 0; }
     .header-actions .hbtn { flex: 1; }
-    .table-container table { min-width: 0; }
+    .table-container { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .table-container table { min-width: 760px; }
+    td, th { padding-left: 14px; padding-right: 14px; white-space: nowrap; }
   }
   @media (max-width: 600px) {
     .main { padding: 16px; gap: 22px; }
@@ -375,17 +378,6 @@
     .chip { min-height: 44px; }
     .mf-hist { gap: 4px; }
     .mf-hist .mh { min-width: 40px; }
-    /* table → cards */
-    table, thead, tbody, tr, td { display: block; }
-    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
-    tbody tr { padding: 12px 16px; border-bottom: 1px solid var(--border); }
-    tbody tr.row-partial, tbody tr.row-mine { box-shadow: inset 4px 0 0 var(--orange); }
-    tbody tr.row-mine { box-shadow: inset 4px 0 0 var(--gold); }
-    td { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 5px 0; border: 0; text-align: right; }
-    td::before { content: attr(data-label); color: var(--text-muted); font-size: 12px; font-weight: 600; text-align: left; flex-shrink: 0; }
-    td.flat-num { font-size: 16px; padding-bottom: 8px; }
-    td.empty-row::before { content: none; }
-    td.empty-row { display: block; }
   }
 </style>
 </head>
@@ -898,17 +890,22 @@ document.addEventListener("DOMContentLoaded", function () {
     animateValue("pending", pending);
     animateValue("closingBalance", openingBalance + totalCollected - totalExpenses);
   }
-  let progressInfo = { collected: 0, due: 0, pct: 0, paidFlats: 0, flats: 0 };
+  let progressInfo = { cleared: 0, due: 0, pct: 0, paidFlats: 0, flats: 0 };
   function renderProgress() {
-    const due = curRows.reduce((s, r) => s + r.due, 0), collected = curRows.reduce((s, r) => s + r.paid, 0);
-    const pct = due > 0 ? Math.min(100, Math.round(collected / due * 100)) : 0;
+    // Only payments up to each flat's due count towards the month's progress; anything extra is shown separately.
+    const due = curRows.reduce((s, r) => s + r.due, 0);
+    const received = curRows.reduce((s, r) => s + r.paid, 0);
+    const cleared = curRows.reduce((s, r) => s + Math.min(r.paid, r.due), 0);
+    const extra = curRows.reduce((s, r) => s + Math.max(r.paid - r.due, 0), 0);
+    const pct = due > 0 ? Math.min(100, Math.round(cleared / due * 100)) : 0;
     const paidFlats = curRows.filter(r => r.status === "paid").length;
-    progressInfo = { collected, due, pct, paidFlats, flats: curRows.length };
-    $("progressText").innerHTML = `<strong>${inr(collected)}</strong> collected of ${inr(due)} due`;
+    progressInfo = { cleared, due, pct, paidFlats, flats: curRows.length };
+    $("progressText").innerHTML = `<strong>${inr(cleared)}</strong> of ${inr(due)} dues cleared`;
     $("progressPct").textContent = pct + "%";
     $("progressFill").style.width = pct + "%";
     $("progressTrack").setAttribute("aria-valuenow", pct);
-    $("progressSub").textContent = `${paidFlats} of ${curRows.length} flats fully paid for ${current ? fullLabel(current) : "this month"}`;
+    $("progressSub").textContent = `${paidFlats} of ${curRows.length} flats fully paid for ${current ? fullLabel(current) : "this month"}` +
+      (extra > 0 ? `. Total received is ${inr(received)}, which includes ${inr(extra)} paid beyond this month's dues (advance or earlier months).` : "");
   }
 
   /* ───────── Charts (with fallback) ───────── */
@@ -1110,7 +1107,7 @@ Thanks`;
   $("shareBtn").addEventListener("click", function () {
     const url = location.origin + location.pathname;
     const p = progressInfo;
-    const text = `Pine Ridge Apartment maintenance dashboard${current ? " – " + fullLabel(current) : ""}: ${inr(p.collected)} of ${inr(p.due)} collected (${p.pct}%), ${p.paidFlats} of ${p.flats} flats paid.` + (refreshText ? ` Data last updated ${refreshText}.` : "");
+    const text = `Pine Ridge Apartment maintenance dashboard${current ? " – " + fullLabel(current) : ""}: ${inr(p.cleared)} of ${inr(p.due)} dues cleared (${p.pct}%), ${p.paidFlats} of ${p.flats} flats paid.` + (refreshText ? ` Data last updated ${refreshText}.` : "");
     if (navigator.share) { navigator.share({ title: "Pine Ridge Dashboard", text, url }).catch(() => {}); return; }
     window.open("https://wa.me/?text=" + encodeURIComponent(text + "\n" + url), "_blank", "noopener");
   });
