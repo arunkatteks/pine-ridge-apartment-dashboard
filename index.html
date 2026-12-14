@@ -453,11 +453,6 @@
         <div class="value"><span class="currency">₹</span><span id="closingBalance">0</span></div>
       </div>
     </div>
-    <div class="progress-card">
-      <div class="progress-top"><span id="progressText" aria-live="polite">—</span><span class="pct" id="progressPct">0%</span></div>
-      <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Maintenance collected this month" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="progress-fill" id="progressFill"></div></div>
-      <div class="progress-sub" id="progressSub"></div>
-    </div>
   </div>
 
   <!-- Charts -->
@@ -840,7 +835,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const ek = sheetKey("expenses", label), mk = sheetKey("maintenance", label);
     curExpenses = asArray(workbookData[ek]);
     curRows = asArray(workbookData[mk]).map(toRow);
-    renderSummary(); renderProgress(); renderCharts(); fillFlats(); renderTable(); renderMyFlat(); renderDefaulters(); updatePayLinks();
+    renderSummary(); renderCharts(); fillFlats(); renderTable(); renderMyFlat(); renderDefaulters(); updatePayLinks();
   }
 
   /* ───────── History per flat ───────── */
@@ -890,24 +885,6 @@ document.addEventListener("DOMContentLoaded", function () {
     animateValue("pending", pending);
     animateValue("closingBalance", openingBalance + totalCollected - totalExpenses);
   }
-  let progressInfo = { cleared: 0, due: 0, pct: 0, paidFlats: 0, flats: 0 };
-  function renderProgress() {
-    // Only payments up to each flat's due count towards the month's progress; anything extra is shown separately.
-    const due = curRows.reduce((s, r) => s + r.due, 0);
-    const received = curRows.reduce((s, r) => s + r.paid, 0);
-    const cleared = curRows.reduce((s, r) => s + Math.min(r.paid, r.due), 0);
-    const extra = curRows.reduce((s, r) => s + Math.max(r.paid - r.due, 0), 0);
-    const pct = due > 0 ? Math.min(100, Math.round(cleared / due * 100)) : 0;
-    const paidFlats = curRows.filter(r => r.status === "paid").length;
-    progressInfo = { cleared, due, pct, paidFlats, flats: curRows.length };
-    $("progressText").innerHTML = `<strong>${inr(cleared)}</strong> of ${inr(due)} dues cleared`;
-    $("progressPct").textContent = pct + "%";
-    $("progressFill").style.width = pct + "%";
-    $("progressTrack").setAttribute("aria-valuenow", pct);
-    $("progressSub").textContent = `${paidFlats} of ${curRows.length} flats fully paid for ${current ? fullLabel(current) : "this month"}` +
-      (extra > 0 ? `. Total received is ${inr(received)}, which includes ${inr(extra)} paid beyond this month's dues (advance or earlier months).` : "");
-  }
-
   /* ───────── Charts (with fallback) ───────── */
   function chartTheme() {
     const cs = getComputedStyle(document.documentElement), v = n => cs.getPropertyValue(n).trim();
@@ -1106,8 +1083,7 @@ Thanks`;
   };
   $("shareBtn").addEventListener("click", function () {
     const url = location.origin + location.pathname;
-    const p = progressInfo;
-    const text = `Pine Ridge Apartment maintenance dashboard${current ? " – " + fullLabel(current) : ""}: ${inr(p.cleared)} of ${inr(p.due)} dues cleared (${p.pct}%), ${p.paidFlats} of ${p.flats} flats paid.` + (refreshText ? ` Data last updated ${refreshText}.` : "");
+    const text = `Pine Ridge Apartment maintenance dashboard${current ? " – " + fullLabel(current) : ""}: check your dues, payment status and expenses.` + (refreshText ? ` Data last updated ${refreshText}.` : "");
     if (navigator.share) { navigator.share({ title: "Pine Ridge Dashboard", text, url }).catch(() => {}); return; }
     window.open("https://wa.me/?text=" + encodeURIComponent(text + "\n" + url), "_blank", "noopener");
   });
