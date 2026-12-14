@@ -52,7 +52,7 @@
       "__EMPTY_1": 1377
     }
   ],
-  "Acct stmt 29-03-26 to 12-12-26 ": [
+  "Acct stmt 29-03-26 to 14-12-26 ": [
     {
       "Date": 46083,
       "Narratoin": "ATW-403875XXXXXX8577-11821625-BANGALORE",
@@ -6255,7 +6255,7 @@
       "Description": "Security Salary",
       "Amount": 13000,
       "__EMPTY_1": "Total collection for the month",
-      "__EMPTY_2": 97500
+      "__EMPTY_2": 105000
     },
     {
       "Date": 46387,
@@ -6271,7 +6271,7 @@
       "Description": "BBMP - Garbage Pickup",
       "Amount": 3500,
       "__EMPTY_1": "Actual left in account as on last day of the month",
-      "__EMPTY_2": -53933.15000000001
+      "__EMPTY_2": -46433.15000000001
     },
     {
       "Date": 46364,
@@ -6279,7 +6279,7 @@
       "Description": "Common area Wifi",
       "Amount": 589,
       "__EMPTY_1": "What we are telling left in account as on last day of the month",
-      "__EMPTY_2": 51112.84999999998
+      "__EMPTY_2": 58612.84999999998
     },
     {
       "Date": 46370,
@@ -6537,15 +6537,15 @@
       "Month": 46357,
       "Flat No": 209,
       "Owner Name": "Jagadish Gopalaiah",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
       "Month": 46357,
       "Flat No": 210,
       "Owner Name": "Venkat Reddy",
       "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Paid": 2500
     },
     {
       "Month": 46357,
@@ -6635,8 +6635,8 @@
       "Month": 46357,
       "Flat No": 403,
       "Owner Name": "Sridhar Reddy",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
       "Month": 46357,
