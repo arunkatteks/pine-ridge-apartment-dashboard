@@ -510,7 +510,7 @@
             <tr role="row">
               <th scope="col" role="columnheader">Flat</th>
               <th scope="col" role="columnheader">Owner</th>
-              <th scope="col" role="columnheader">Amount Due</th>
+              <th scope="col" role="columnheader">Monthly Due</th>
               <th scope="col" role="columnheader">Amount Paid</th>
               <th scope="col" role="columnheader">Balance</th>
               <th scope="col" role="columnheader">Status</th>
@@ -694,17 +694,15 @@ document.addEventListener("DOMContentLoaded", function () {
     const n = Number(String(v == null ? "" : v).replace(/[₹,\s]/g, ""));
     return isFinite(n) ? n : 0;
   }
-  function statusOf(due, paid) {
-    if (paid === 0 && due > 0) return "unpaid";
-    if (due - paid > 0) return "partial";
-    return "paid";
-  }
+  // In your sheet, "Amount Due" is the balance still to be paid, and "Amount Paid" is what has been received.
+  // So: monthly total = paid + still due; balance = still due.
   function toRow(item) {
-    const due = num(pick(item, "due")), paid = num(pick(item, "paid"));
+    const outstanding = Math.max(num(pick(item, "due")), 0), paid = num(pick(item, "paid"));
     return {
       flat: String(pick(item, "flat") == null ? "" : pick(item, "flat")).trim(),
       owner: String(pick(item, "owner") == null ? "" : pick(item, "owner")).trim(),
-      due, paid, balance: Math.max(due - paid, 0), status: statusOf(due, paid)
+      due: outstanding + paid, paid, balance: outstanding,
+      status: outstanding <= 0 ? "paid" : (paid > 0 ? "partial" : "unpaid")
     };
   }
   function sheetKey(prefix, label) {
@@ -977,7 +975,7 @@ document.addEventListener("DOMContentLoaded", function () {
       return `<tr role="row"${cls ? ` class="${cls}"` : ""}>
         <td role="cell" class="flat-num" data-label="Flat">${esc(r.flat)}</td>
         <td role="cell" class="owner" data-label="Owner">${esc(r.owner)}</td>
-        <td role="cell" class="amount" data-label="Amount due">${inr(r.due)}</td>
+        <td role="cell" class="amount" data-label="Monthly due">${inr(r.due)}</td>
         <td role="cell" class="amount" data-label="Amount paid">${inr(r.paid)}</td>
         <td role="cell" class="amount" data-label="Balance">${r.balance > 0 ? `<span style="color:var(--orange);font-weight:600">${inr(r.balance)}</span>` : `<span style="color:var(--green)">₹0</span>`}</td>
         <td role="cell" data-label="Status"><span class="badge ${r.status}">${STATUS_TEXT[r.status]}</span></td>
@@ -1017,7 +1015,7 @@ document.addEventListener("DOMContentLoaded", function () {
     box.innerHTML = `
       <div class="myflat-head"><span class="mf-flat">${esc(r.flat)}</span><span class="mf-owner">${esc(r.owner)}</span><span class="badge ${r.status}">${STATUS_TEXT[r.status]}</span></div>
       <div class="mf-stats">
-        <div class="mf-stat"><span>Due</span><b>${inr(r.due)}</b></div>
+        <div class="mf-stat"><span>Monthly due</span><b>${inr(r.due)}</b></div>
         <div class="mf-stat"><span>Paid</span><b>${inr(r.paid)}</b></div>
         <div class="mf-stat"><span>Balance</span><b style="color:${r.balance > 0 ? "var(--orange)" : "var(--green)"}">${inr(r.balance)}</b></div>
       </div>
@@ -1133,15 +1131,13 @@ Thanks`;
       if (!Array.isArray(rows)) { add("error", `"${k}" is not a list of rows.`); return; }
       if (!rows.length) { add("warn", `"${k}" has no rows.`); return; }
       checkColumns(k, rows, [{ f: "flat", req: true }, { f: "owner", req: false }, { f: "due", req: true, numeric: true }, { f: "paid", req: true, numeric: true }]);
-      const seen = new Map(), dups = [], over = [], noFlat = [];
+      const seen = new Map(), dups = [], noFlat = [];
       rows.map(toRow).forEach((r, i) => {
         if (!r.flat) { noFlat.push(i + 2); return; }
         if (seen.has(norm(r.flat))) dups.push(r.flat); else seen.set(norm(r.flat), 1);
-        if (r.paid > r.due) over.push(r.flat);
       });
       if (noFlat.length) add("warn", `"${k}": ${noFlat.length} row(s) have no flat number (e.g. row ${noFlat[0]}).`);
       if (dups.length) add("error", `"${k}": flat ${[...new Set(dups)].join(", ")} appears more than once.`);
-      if (over.length) add("warn", `"${k}": paid is more than due for ${[...new Set(over)].join(", ")} (advance or typo?).`);
     });
 
     issues.forEach(i => (i.level === "error" ? console.error : console.warn)("[data check] " + i.msg));
