@@ -2508,7 +2508,11 @@
       "RefNO": "0000000132057639",
       "Value Date": "11/12/26",
       "Credit": 2500,
-      "Closing balance": 65145.63
+      "Closing balance": 65145.63,
+      "__EMPTY": 46370,
+      "__EMPTY_1": "Essentials",
+      "__EMPTY_2": "Book, pen, wipe and cleaning liquid",
+      "__EMPTY_3": 894
     },
     {
       "Date": "12/12/26",
@@ -6255,7 +6259,7 @@
       "Description": "Security Salary",
       "Amount": 13000,
       "__EMPTY_1": "Total collection for the month",
-      "__EMPTY_2": 105000
+      "__EMPTY_2": 117500
     },
     {
       "Date": 46387,
@@ -6263,7 +6267,7 @@
       "Description": "Housekeeping Salary",
       "Amount": 11000,
       "__EMPTY_1": "Total spent in for the month",
-      "__EMPTY_2": 108642
+      "__EMPTY_2": 109536
     },
     {
       "Date": 46387,
@@ -6271,7 +6275,7 @@
       "Description": "BBMP - Garbage Pickup",
       "Amount": 3500,
       "__EMPTY_1": "Actual left in account as on last day of the month",
-      "__EMPTY_2": -46433.15000000001
+      "__EMPTY_2": -34827.15000000001
     },
     {
       "Date": 46364,
@@ -6279,7 +6283,7 @@
       "Description": "Common area Wifi",
       "Amount": 589,
       "__EMPTY_1": "What we are telling left in account as on last day of the month",
-      "__EMPTY_2": 58612.84999999998
+      "__EMPTY_2": 70218.84999999998
     },
     {
       "Date": 46370,
@@ -6334,6 +6338,12 @@
       "Category": "Essentials",
       "Description": "New LED bulbs",
       "Amount": 400
+    },
+    {
+      "Date": 46370,
+      "Category": "Essentials",
+      "Description": "Book, pen, wipe and cleaning liquid",
+      "Amount": 894
     }
   ],
   "Maintenance December 2026": [
@@ -6397,8 +6407,8 @@
       "Month": 46357,
       "Flat No": "G09",
       "Owner Name": "Manujanth Veera",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
       "Month": 46357,
@@ -6481,8 +6491,8 @@
       "Month": 46357,
       "Flat No": 201,
       "Owner Name": "Ramana SS Paradise",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
       "Month": 46357,
@@ -6509,15 +6519,15 @@
       "Month": 46357,
       "Flat No": 205,
       "Owner Name": "Swetha Krishnappa",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
       "Month": 46357,
       "Flat No": 206,
       "Owner Name": "Madhusudhan Reddy",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
       "Month": 46357,
@@ -6558,8 +6568,8 @@
       "Month": 46357,
       "Flat No": 302,
       "Owner Name": "Prasad Gupta",
-      "Amount Due": 2500,
-      "Amount Paid": 0
+      "Amount Due": 0,
+      "Amount Paid": 2500
     },
     {
       "Month": 46357,
