@@ -52,7 +52,7 @@
       "__EMPTY_1": 1377
     }
   ],
-  "Acct stmt 29-03-26 to 14-12-26 ": [
+  "Acct stmt 29-03-26 to 18-12-26 ": [
     {
       "Date": 46083,
       "Narratoin": "ATW-403875XXXXXX8577-11821625-BANGALORE",
@@ -2537,6 +2537,54 @@
       "Value Date": "14/12/26",
       "Debit": 18573,
       "Closing balance": 13322.63
+    },
+    {
+      "Date": "14/12/26",
+      "Narratoin": "UPI-SOWJANYA A-******0072@YBL-KVBL0001467-321482693708-PAYMENT FROM PHONE",
+      "RefNO": "0000321482693708",
+      "Value Date": "14/12/26",
+      "Credit": 1000,
+      "Closing balance": 14322.63
+    },
+    {
+      "Date": "15/12/26",
+      "Narratoin": "UPI SETTLEMENT -CNT784- 15/12/26",
+      "RefNO": "000000000000000",
+      "Value Date": "15/12/26",
+      "Credit": 10000,
+      "Closing balance": 24322.63
+    },
+    {
+      "Date": "16/12/26",
+      "Narratoin": "UPI SETTLEMENT -CNT784- 16/12/26",
+      "RefNO": "000000000000000",
+      "Value Date": "16/12/26",
+      "Credit": 4951.32,
+      "Closing balance": 29273.95
+    },
+    {
+      "Date": "17/12/26",
+      "Narratoin": "UPI SETTLEMENT -CNT784- 17/12/26",
+      "RefNO": "000000000000000",
+      "Value Date": "17/12/26",
+      "Credit": 5000,
+      "Closing balance": 34273.95
+    },
+    {
+      "Date": "18/12/26",
+      "Narratoin": "UPI SETTLEMENT -CNT784- 18/12/26",
+      "RefNO": "000000000000000",
+      "Value Date": "18/12/26",
+      "Credit": 2451.32,
+      "Closing balance": 36725.27
+    },
+    {
+      "Date": "18/12/26",
+      "Narratoin": "NEFT DR-UBIN0920304-ARUNA K S-NETBANK, MUM-HDFCH01483418687-WIPELIQUIDPENBOOK",
+      "RefNO": "HDFCH01483418687",
+      "Value Date": "18/12/26",
+      "Debit": 894,
+      "Closing balance": 35831.27
     }
   ],
   "Expenses April 2026": [
@@ -6241,7 +6289,7 @@
       "Date": 46327,
       "Category": "Balance",
       "Description": "Opening Balance",
-      "Amount": 58888.669999999984,
+      "Amount": 62254.84999999998,
       "__EMPTY_1": "Actual carry forwarded to account as on 1st of the month",
       "__EMPTY_2": -42791.15000000001
     },
